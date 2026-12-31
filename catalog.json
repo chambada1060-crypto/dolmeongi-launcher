@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "revision": "launcher-0.1.14-20261229T035542Z",
+  "revision": "launcher-0.1.15-20261231T130316Z",
   "launcher": {
-    "version": "0.1.14",
-    "url": "https://github.com/chambada1060-crypto/dolmeongi-launcher/releases/download/v0.1.14/DolmeongiLauncher.exe",
-    "sha256": "b5966dd5729cb53f8bfe25502cf922a0d9b4745ea8c1f5cb54b2e55e54d74626"
+    "version": "0.1.15",
+    "url": "https://github.com/chambada1060-crypto/dolmeongi-launcher/releases/download/v0.1.15/DolmeongiLauncher.exe",
+    "sha256": "81877d405d5f7cb8930d968d051722d223ea60a0f06dd19fbdcb073236fc0418"
   },
   "games": [
     {
@@ -502,5 +502,5 @@
     }
   ],
   "hungerPatchUrl": "https://github.com/chambada1060-crypto/dolmeongi-launcher/releases/download/v0.1.12/HUNGER_KoreanPatch_v1.5.zip",
-  "abioticPatchUrl": "https://github.com/chambada1060-crypto/dolmeongi-launcher/releases/download/v0.1.14/LiveMapKO_Office_Text_v1.0.zip"
+  "abioticPatchUrl": "https://github.com/chambada1060-crypto/dolmeongi-launcher/releases/download/v0.1.15/LiveMapKO_All_Text_v1.1.zip"
 }
