@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "revision": "launcher-0.1.15-20261231T130316Z",
+  "revision": "launcher-0.1.16-20261231T231340Z",
   "launcher": {
-    "version": "0.1.15",
-    "url": "https://github.com/chambada1060-crypto/dolmeongi-launcher/releases/download/v0.1.15/DolmeongiLauncher.exe",
-    "sha256": "81877d405d5f7cb8930d968d051722d223ea60a0f06dd19fbdcb073236fc0418"
+    "version": "0.1.16",
+    "url": "https://github.com/chambada1060-crypto/dolmeongi-launcher/releases/download/v0.1.16/DolmeongiLauncher.exe",
+    "sha256": "6ba72de907eda948d01c3972ce04a819260ddf3aedea74de6f4525c18e5a4067"
   },
   "games": [
     {
@@ -498,6 +498,27 @@
         "PalServer-Win64-Shipping"
       ],
       "gameFiles": [],
+      "components": []
+    },
+    {
+      "id": "abioticfactor",
+      "title": "에이바이오틱 팩터",
+      "status": "active",
+      "message": null,
+      "appId": "427410",
+      "folder": "AbioticFactor",
+      "adapter": "steam",
+      "modules": [],
+      "processes": [
+        "AbioticFactor",
+        "AbioticFactor-Win64-Shipping"
+      ],
+      "gameFiles": [
+        {
+          "path": "AbioticFactor/Binaries/Win64/AbioticFactor-Win64-Shipping.exe",
+          "sha256": "F42705A4E3E127A5E9E259DBB271B5323DCB940D39C7F067AFA54BB1EF41F567"
+        }
+      ],
       "components": []
     }
   ],
