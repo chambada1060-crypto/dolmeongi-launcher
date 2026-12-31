@@ -29,7 +29,7 @@
 HUNGER 항목에서 **한글패치 설치**를 누르면 Steam 핫픽스 2 빌드 27261870용 한글패치 v1.5를 내려받아 설치합니다. 설치 뒤 Steam에서 게임을 실행하세요.
 
 
-에이바이오틱 팩터에서 **한 번에 설치**를 누르면 Steam 빌드 27221829용 한글패치와 사무 구역 지도 3장이 적용됩니다. 기본 한글패치는 제작팀 GitHub에서 직접 받습니다. 지도는 게임에서 LiveMap 1.2를 먼저 구독하고 게임을 종료한 뒤 설치하세요. 구독 전에는 기본 한글패치만 설치됩니다. 지도 변경분은 설치된 모드를 읽어 별도 파일로 적용됩니다.
+에이바이오틱 팩터에서 **한 번에 설치**를 누르면 Steam 빌드 27221829용 한글패치와 LiveMap 지도 89장이 적용됩니다. 기본 한글패치는 제작팀 GitHub에서 직접 받습니다. 지도는 게임에서 LiveMap 1.2를 먼저 구독하고 게임을 종료한 뒤 설치하세요. 구독 전에는 기본 한글패치만 설치됩니다. 지도 변경분은 설치된 모드를 읽어 별도 파일로 적용됩니다.
 구버전 한글패치 파일 pakchunk0-Windows_P.pak이 있으면 설치할 때 게임 폴더의 .dolmeongi/abiotic 아래로 옮겨 보관합니다. 원본 pakchunk0-Windows.pak은 유지합니다. 게임의 접근성 설정에서 언어를 한국어로 선택하세요.
 
 [한국어 패치 1.8.2 제작팀](https://github.com/Skyblue-Sky/abioticfactor-localization-korean/releases/tag/1.8.2) · [LiveMap 원작자 ZakovAU](https://mod.io/g/abiotic-factor/m/livemap)
